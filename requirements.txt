@@ -1,5 +1,5 @@
 pyTelegramBotAPI==4.22.1
 flask==3.0.3
 requests==2.32.3
-neonize==0.3.8
+neonize==0.12.4
 protobuf==6.32.1
